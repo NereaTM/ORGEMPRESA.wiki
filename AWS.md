@@ -3,7 +3,7 @@
 1. Ip publica
 2. Security group que permita 8080 (aplicación) y el 22 (ssh)
 
-## INSTANCIA CREADA# 
+## INSTANCIA CREADA
 ![image](https://github.com/user-attachments/assets/aa6264d7-face-4030-871d-92dd4a848176)
 
 # CONEXION A LA EC2
@@ -16,7 +16,7 @@ Nos conectamos a linux `ssh -i "claveUbuntu.pem" ubuntu@ec2-{IP VARIABLE}.comput
 **Clonamos el repositorio** `https://github.com/NereaTM/ORGEMPRESA.git`
 
 Lanzamos el contenedor `docker compose -f docker/docker-compose.yaml up -d --build`
-### Copiando la dirección {IPv4 pública}:8080 en el buscador aparecerá la web
+#### Copiando la dirección {IPv4 pública}:8080 en el buscador aparecerá la web
 ![image](https://github.com/user-attachments/assets/20115589-a0c5-432d-a524-45899f85f1eb)
 
 Paramos el contenedor `docker compose -f docker/docker-compose.yaml down`
