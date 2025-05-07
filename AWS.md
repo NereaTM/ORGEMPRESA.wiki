@@ -13,7 +13,8 @@ Nos conectamos a linux `ssh -i "claveUbuntu.pem" ubuntu@ec2-{IP VARIABLE}.comput
 1. https://docs.d1.docker.com/engine/install/ubuntu/
 1. https://docs.docker.com/engine/install/linux-postinstall/
 
-## Clonamos el repositorio** `https://github.com/NereaTM/ORGEMPRESA.git`
+## Clonamos el repositorio** 
+`https://github.com/NereaTM/ORGEMPRESA.git`
 
 #### Lanzamos el contenedor `docker compose -f docker/docker-compose.yaml up -d --build`
 #### Copiando la dirección {IPv4 pública}:8080 en el buscador aparecerá la web
