@@ -1,4 +1,4 @@
-## Uso
+### Uso
 
 1. **Login**:
    - Accede al sistema con un usuario y contraseña válidos. Si no tienes cuenta, crea un nuevo usuario.
