@@ -9,15 +9,15 @@
 # CONEXION A LA EC2
 Nos conectamos a linux `ssh -i "claveUbuntu.pem" ubuntu@ec2-{IP VARIABLE}.compute-1.amazonaws.com`
 
-**Instalación de docker en una maquina ubuntu**
+## Instalación de docker en una maquina ubuntu**
 1. https://docs.d1.docker.com/engine/install/ubuntu/
 1. https://docs.docker.com/engine/install/linux-postinstall/
 
-**Clonamos el repositorio** `https://github.com/NereaTM/ORGEMPRESA.git`
+## Clonamos el repositorio** `https://github.com/NereaTM/ORGEMPRESA.git`
 
-Lanzamos el contenedor `docker compose -f docker/docker-compose.yaml up -d --build`
+#### Lanzamos el contenedor `docker compose -f docker/docker-compose.yaml up -d --build`
 #### Copiando la dirección {IPv4 pública}:8080 en el buscador aparecerá la web
 ![image](https://github.com/user-attachments/assets/20115589-a0c5-432d-a524-45899f85f1eb)
 
-Paramos el contenedor `docker compose -f docker/docker-compose.yaml down`
+#### Paramos el contenedor `docker compose -f docker/docker-compose.yaml down`
 
